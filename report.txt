@@ -1,0 +1,5 @@
+Valid records: 5
+Skipped records: 4
+Average marks: 85.00
+Highest marks: 95.00
+Lowest marks: 75.00
